@@ -1,8 +1,5 @@
-# demixr.github.io
+# Demixr website
 
-Demixr slides presentation made with `reveal.js`.
+Static GitHub Pages homepage for [Demixr](https://github.com/demixr/demixr-app). The original project presentation is at [`/slides/`](slides/).
 
-## Project repository
-
-Checkout this [repository](https://github.com/demixr/demixr-app) to see the
-project.
+Run `python3 -m http.server 8000` from this directory to view it locally.
